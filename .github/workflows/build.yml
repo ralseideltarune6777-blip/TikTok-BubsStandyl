@@ -30,7 +30,6 @@ jobs:
         with:
           packages: platform-tools platforms;android-35 build-tools;35.0.0
 
-      - name: Install Android SDK packages
 
       - name: Build debug APK
         run: ./gradlew --no-daemon :app:assembleDebug
