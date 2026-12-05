@@ -1,0 +1,11 @@
+# Gradle
+.gradle/
+
+# Android build outputs
+**/build/
+
+# Local environment files
+local.properties
+.idea/
+*.iml
+.DS_Store
