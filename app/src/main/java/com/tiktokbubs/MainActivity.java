@@ -91,7 +91,7 @@ public final class MainActivity extends Activity {
             float cardY = y + d(84);
             drawConnection(c, x + d(22), cardY, width - d(44), "Twitch", "NOT CONNECTED", 0xFF8E6BFF);
             drawConnection(c, x + d(22), cardY + d(58), width - d(44), "Discord", "NOT CONNECTED", 0xFF59C7FF);
-            drawConnection(c, x + d(22), cardY + d(116), width - d(44), "TikTok LIVE", "EXPERIMENTAL", 0xFFFF69C9);
+            drawConnection(c, x + d(22), cardY + d(116), width - d(44), "TikFinity Mobile", "AUDIO ONLY · TEXT BRIDGE UNAVAILABLE", 0xFFFF69C9);
 
             float listY = cardY + d(188);
             text(c, "RECENT CHAT", x + d(24), listY, d(11), 0xFFB7ACD4, true);
@@ -192,7 +192,7 @@ public final class MainActivity extends Activity {
                             }
                             invalidate();
                         } else if (y > panelY + 80 && y < panelY + 260) {
-                            Toast.makeText(MainActivity.this, "Connectors are not configured in this build.", Toast.LENGTH_SHORT).show();
+                            Toast.makeText(MainActivity.this, "TikFinity Mobile provides audio/TTS only. Text bubbles require Desktop DAPI.", Toast.LENGTH_LONG).show();
                         }
                     } else if (!panelVisible && x < 190 && y < 80) {
                         panelVisible = true;

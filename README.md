@@ -43,13 +43,14 @@ The manifest declares Quest 2, Quest Pro, Quest 3, Quest 3S, and VR glasses supp
 - Hide/show control.
 - Filter toggle state.
 - Simple swipe scrolling through sample messages.
-- Connection rows that clearly report `NOT CONNECTED` or `EXPERIMENTAL` rather than pretending to authenticate.
+- Connection rows that clearly report `NOT CONNECTED` or `AUDIO ONLY` rather than pretending to authenticate.
+- TikFinity Mobile status row and an explanatory audio-only message.
 
 ## Not implemented or not verified
 
 - Twitch OAuth and live chat WebSocket integration.
 - Discord OAuth, gateway connection, or bot integration.
-- TikTok LIVE comment integration. Any implementation requires a legitimate supported API or an authorized backend; scraping is not included.
+- TikTok LIVE text-comment integration. TikFinity Mobile documents audio alerts and TTS, but not an outbound text-event API. TikFinity Desktop DAPI requires a desktop app on the same computer, so text bubbles remain disabled without that relay.
 - Cross-game drawing over arbitrary immersive apps.
 - Universal controller grabbing outside the app's own Horizon OS panel. The current interaction relies on standard Android targeted input delivered to the panel.
 - Quest hardware installation, Spatial Simulator verification, multi-window placement, or per-game compatibility testing. These require a Quest device or Meta's simulator.
